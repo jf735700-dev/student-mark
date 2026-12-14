@@ -1,0 +1,11 @@
+import matplotlib.pyplot as plt
+courses=["Python","Java","Web Design","Data Science"]
+students=[40,25,20,15]
+plt.pie(
+    students,
+    labels=courses,
+    autopct="%1.1f%%",
+    startangle=90
+)
+plt.title("Student Course Enrollment")
+plt.show()
