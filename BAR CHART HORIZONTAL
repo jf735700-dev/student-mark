@@ -1,0 +1,8 @@
+import matplotlib.pyplot as plt
+employees =["Arun","Priya","Kumar","Divya"]
+salary=[25000,35000,30000,45000]
+plt.barh(employees,salary,color="orange")
+plt.title("Employee Salary Comparison")
+plt.xlabel("salary")
+plt.ylabel("Employee")
+plt.show()
